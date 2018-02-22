@@ -1,1 +1,1 @@
-Welcome to the Tropicalizaci-n wiki!
+Welcome to the Tropicalizacion wiki!
