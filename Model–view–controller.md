@@ -23,4 +23,4 @@ D) La vista obtiene los datos del modelo cuando este ha cambiado y despliega est
 
 
 ## Gestion 
-En muchos casos se utilizan aplicaciones para gestionar 
+En muchos casos se utilizan aplicaciones para gestionar con mayor facilidad las deferentes partes del sistema, estas no cambian el concepto de este sino que solo facilitan el poner en practica el uso de esto, las bases de datos se recomienda el uso mySQL o  MongoDB
