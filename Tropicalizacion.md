@@ -1,3 +1,3 @@
  Welcome to the Tropicalizacion wiki!
 
-Modelo general 
+Este es el wiki para el trabajo en el TCU de tropicalizacion de la tecnologia que pretende lograr una mejorar 
