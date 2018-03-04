@@ -1,4 +1,9 @@
+![MongoDB](https://zdnet3.cbsistatic.com/hub/i/r/2017/10/19/58167892-60ef-4eec-a43a-3e5cda4a7ea5/resize/370xauto/44143a11635e1f75ab8ec36318aaa16d/mongo-db-logo.png)
+
 # Mongo DB 
+
+
+
 tiene como caracteristica principal que es NoSQL lo que quiere deci que es una base de datos no ralacionada este tipo de mecanismos de de almacenamiento estas son utiliazadas para bigf data y aplicaciones web en tiempo real entre sus ventajas esta que se pueden crar documentos sin una estructura definida cada documento puede tener una estructura propia, la sintaxis puede varias entre bases de datos y se pueden agregar archivos sobre la marcha. 
 
 
