@@ -1,1 +1,1 @@
-Welcome to the Tropicalizacion wiki!
+Este es el Wiki para el TCU de Tropicalizacion de la tecnologia !
