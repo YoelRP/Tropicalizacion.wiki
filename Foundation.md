@@ -1,5 +1,4 @@
-Foundation  
-![Foundation](http://uxdclass.com/foundation-the-most-advanced-responsive-front-end-framework-in-the-world)
+Foundation  ![w](http://uxdclass.com/wp-content/uploads/2017/09/Foundation-The-most-advanced-responsive-front-end-framework-in-the-world.jpg)
 Es un Framework para cualquier dispocitivo, con facil accessibilidad , esta conpuesto por una familia de repocitorios hechos para front-end las cuales incluyen posee los componente de HTML y CSS ,ademas tambien tiene  plantillas y fragmentos de código,tipografía, formularios, botones; ademas es modular y esta basado en una serie de hojas tipo Sass, al ser modular tiene la ventaja de que los desarrolladores pueden modificar el archivo  Foundation en si mismo solo agregando las secciones que decean utilizar 
 
 ## Compatibiliada 
