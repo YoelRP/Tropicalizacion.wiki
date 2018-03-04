@@ -1,13 +1,20 @@
-Un framework es una abstracion en la que tenemos un conjunto de estandares, convenciones , paradigmas y metodologias, que ya han sido probadas, este nos da la ventaja de evitar tareas repetivas y nos ayuda a aumentar la productividad este entorno de marco universa tiene que ser reutilizable , los frameworks pueden incluir soporte, compiladores , bibliotecas , conjuntos de herramienta. Estoy ayudan al trabajo en equipo ya que al mantener todos las mismas practicas se puede creear un producto de mayor calidad.
+Un framework es una abstracción en la que tenemos un conjunto de estándares, convenciones , paradigmas y metodologías, que ya han sido probadas, este nos da la ventaja de evitar tareas respetivas y nos ayuda a aumentar la productividad este entorno de marco universal tiene que ser reutilizable , los frameworks pueden incluir soporte, compiladores , bibliotecas , conjuntos de herramienta. Estoy ayudan al trabajo en equipo ya que al mantener todos las mismas prácticas se puede crear un producto de mayor calidad.
 
 Existen varios tipos de framework como son 
 # Model–view–controller 
-este se explica completamente en la pagina de MVC 
+Este se explica completamente en la pagina de MVC 
 
 # Push-based vs. pull-based
 En este modo como git podemos ver que cada uno de los usuarios hace un push de los datos y todos van 
 
-# Three-tier organization 
+# Three-tier organization (organizacion de 3 capas)
 
-Presentation Tier
-Business Tier
+Capa de presentación
+Esta encapsula lo que es el controlador y los view en el caso de  Model–view–controller y en estos son los que interactúan con el usuario 
+
+Capa lógica 
+Esta capa se encarga de procesar los datos de los comandos, evalúa estos y hace los cálculos para hacer la solicitud a la capa de datos 
+
+
+Capa de accesso de datos  
+En este se tienen ona o más clases que se encargan de accesar los datos entre mas capas se tienen mas lenta suele ser el proceso pero también suele ser más seguro.
