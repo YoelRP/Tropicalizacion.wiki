@@ -1,7 +1,35 @@
-Este es un microframework esto ya que tiene pocas dependencias de los tipos de bibliotecas esa escrito en python y bassedo en las herramientas de werkzeug 
+Este es un microframework esto ya que tiene pocas dependencias de los tipos de bibliotecas esa escrito en python y basado en las herramientas de werkzeug , una de las principales caracteristicas de Flask es su simplicidad y flexibilidad, esto quiere decir que el desarrollador puede tener mas control, si se desea enfocar en la experiencia on en el aprendizaje es mas recomendable que otras como Django 
 
-Caracteristicas 
+Características 
 
-* contriene un servidor y un debugger 
-* tiene una unidad de prueas integrada
-* usa Jinja2 como template 
+* Contiene un servidor y un debugger 
+* Tiene una unidad de pruebas integrada
+* Usa Jinja2 como template
+
+## Modo de depuracion
+el 
+
+## Inicio en Flask
+Para iniciar con flask lo primero instalar el mismo lo cual lo podemos hacer facilmente mediante el uso de pip y el comando 
+`pip3 install flask --user`
+
+
+### Hello world 
+
+`from flask import Flask`
+
+`app = Flask(__name__)`
+
+`@app.route("/")`
+`def hello():`
+  `return "Hello, World!"`
+  
+`if __name__ == "__main__":`
+  `app.run()`
+
+
+### Quickstart 
+[Quickstart](http://flask.pocoo.org/docs/0.12/quickstart/#debug-mode)
+
+### Tutorial 
+[Tutorial ](https://www.youtube.com/watch?v=zRwy8gtgJ1A&t=191s)
