@@ -1,6 +1,5 @@
 
-Django 
-Es un python web framework libre  este nos ayuda a manejar con mayor facilidad el comportamiento de los diferentes 
+Django es un python web framework libre  este nos ayuda a manejar con mayor facilidad el comportamiento de los diferentes 
  
 tiene un conjunto de aplicaciones de backend como los es 
 * Identificacion de usuario 
@@ -13,6 +12,7 @@ Eeste nos ayuda a manejar las bases de datos utilizando la intruciones enviadas 
 Una de las mayores ventajas que tiene Django es que es de los frameworks mas viejos y se matiene contante en su uso por lo tanto tambien en es de los que tiene mejor documetacion, ejemplos. 
 
 Django tiene una filosofia para no crear bloques iguales  y fomentar la reduccion dle mismo, otra caracteristica importante es que usa un patron MVC el cual nombra difente pero mantiene el sistema de tal modo que  Model-View-Controller (MVC) se convierte en Model-Template-View (MTV), tambien permite hacer consultas de la base de datos se escriban en código Python directamente en lugar de usar sentencias SQL>
+
 
 ### Como funciona 
 
