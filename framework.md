@@ -5,9 +5,8 @@ Existen varios tipos de framework como son
 Este se explica completamente en la pagina de [MVC](https://github.com/YoelRP/Tropicalizacion/wiki/Model–view–controller) 
 
 # Push-based vs. pull-based
-En este modo como git podemos ver que cada uno de los usuarios hace un push de los datos y todos van 
-
-# Three-tier organization (organizacion de 3 capas)
+Esta arquitectura se basa en hace una extracción , estos frameworks usan una capa de vista que puede extraer resultados de varios controlados según sea necesario 
+# Three-tier organization (organización de 3 capas)
 
 Capa de presentación
 Esta encapsula lo que es el controlador y los view en el caso de  Model–view–controller y en estos son los que interactúan con el usuario 
@@ -16,5 +15,5 @@ Capa lógica
 Esta capa se encarga de procesar los datos de los comandos, evalúa estos y hace los cálculos para hacer la solicitud a la capa de datos 
 
 
-Capa de accesso de datos  
-En este se tienen ona o más clases que se encargan de accesar los datos entre mas capas se tienen mas lenta suele ser el proceso pero también suele ser más seguro.
+Capa de acceso de datos  
+En este se tienen una o más clases que se encargan de accesar los datos entre más capas se tienen más lenta suele ser el proceso pero también suele ser más seguro.
