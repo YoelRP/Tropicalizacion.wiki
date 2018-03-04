@@ -2,7 +2,7 @@ Un framework es una abstracción en la que tenemos un conjunto de estándares, c
 
 Existen varios tipos de framework como son 
 # Model–view–controller 
-Este se explica completamente en la pagina de MVC 
+Este se explica completamente en la pagina de [MVC](https://github.com/YoelRP/Tropicalizacion/wiki/Model–view–controller) 
 
 # Push-based vs. pull-based
 En este modo como git podemos ver que cada uno de los usuarios hace un push de los datos y todos van 
