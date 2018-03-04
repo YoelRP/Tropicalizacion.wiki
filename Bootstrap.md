@@ -1,6 +1,9 @@
 Bootstrap es un libreria open source para trabaja en el front end del diseño de aplicaciones web y painas web este tiene templates para HTML y CSS, Una de las grandes ventajas que tiene bootstap es su regilla esto le permite adaptar el sitio web no solo a para computadoras si no que tambien para dispositivos moviles , ademas de esto tiene botones y tablas las cuales nos permite crear un sitio que sea amigable con el usuario. 
 
- 
+### Diferencias entre bootstrap 3 y  bootstrap 4
+
+Exiten dos veciones de esta libreria que estan siendo usadas actualmete que son bootstrap 3 y bootstrap 4 entre algunas de las diferencias que encontramos es el cabio de less to sass esto nos ayuda a compiular rapidamente 
+tambien tenemos un estilo mas flat , tenemos tambien cambios en la grilla para hacer mas dinamic , otro de los grandes cambios que nos presenta esta nueva vesion es el usos de cards para remplazar los paneles 
 
 
 ## Tutoriales 
@@ -19,4 +22,10 @@ tanto como para bootstrap 3
 [bootstrap 3 ](https://www.youtube.com/watch?v=nug1pMke-y4&list=PLhSj3UTs2_yWTKvu1Aq3xUhzIJNBZ3MFW)
 
 como para bootstrap 4
+
+
+
+
 [bootstap 4 ](https://www.youtube.com/watch?v=xzZBp0hPX0Y&list=PLhSj3UTs2_yWTKvu1Aq3xUhzIJNBZ3MFW&index=39)
+
+[BOOTSTRAP 4 curso 2 ](https://www.youtube.com/watch?v=-83eiJ9EaD4)
