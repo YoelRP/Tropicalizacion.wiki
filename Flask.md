@@ -1,3 +1,5 @@
+![Flask](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Flask_logo.svg/460px-Flask_logo.svg.png)
+
 Este es un microframework esto ya que tiene pocas dependencias de los tipos de bibliotecas esa escrito en python y basado en las herramientas de werkzeug , una de las principales caracteristicas de Flask es su simplicidad y flexibilidad, esto quiere decir que el desarrollador puede tener mas control, si se desea enfocar en la experiencia on en el aprendizaje es mas recomendable que otras como Django 
 
 Características 
