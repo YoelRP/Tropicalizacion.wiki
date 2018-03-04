@@ -24,6 +24,12 @@ luego de esto podemos usar el comando
 
 `use <nombre de la base de datos>`
 
+el comando 
+
+`db `
+
+muestra la base de datos donde estoy trabajando 
+
 para crear una base de datos con sus caracteristicas 
 
 `db.<nombre de la clase >.insert<<atributo1:"valor",atributo2:"valor2",atributo3:"valor3">>`
@@ -35,6 +41,18 @@ en el caso de las plantas que es uno de los primeros proyectos en este TCU podem
 podemos usar el metodo find para encontrar todos los datos dentro de un documento:
 db.<nombre de la clase>.find()
 
+esta operacion tambien no permite sabe si alguno cumple un determinado valor por ejemplo
+db.<nombre de la clase>.find({"valor": 15.0})
 
+encuantra todos los que cumplan que en el campo de valor tener 15.0 tambian se puede usar para encontrar otras condiciones como
+
+db.<nombre de la clase>.find({"valor": {$lt: 20.0}})
+
+este va a buscar todos los que sean menores que 20 esto es porque lt= less than(menos que ) al igual hay otas condiciones como: 
+* $lte menor o igual 
+* $gt mayor 
+* $gte mayor o igual 
+* $ne No es igual 
+para agregar mas de una condicion en forma de AND usamos una ","  y en forma de or usamos $or : [{key1: valor1},{key2: valor2}]
 
 
