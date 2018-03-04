@@ -15,10 +15,10 @@ Es un modelo de arquitectura de software muy usada para separar los datos de la 
 Es como se presenta el modelo al usuario el usuario es lo que se usa para interactuar (es la interfaz de usuario )  
 
 ## Interacción de los componentes
-A) El usuario interactua con la interfaz esto se logra mediante el teclado o este tipo de cosas 
-B) El controlador recibe las notificaciones  en forma de objeto por parte de las vistas 
-C) El controlador se comunica con el modulo para indicar le a este como debe modificar ,usualmente con las peticiones del usuario 
-D) La vista obtiene los datos del modelo cuando este ha cambiado y despliega estos 
+* El usuario interactua con la interfaz esto se logra mediante el teclado o este tipo de cosas 
+* El controlador recibe las notificaciones  en forma de objeto por parte de las vistas 
+* El controlador se comunica con el modulo para indicar le a este como debe modificar ,usualmente con las peticiones del usuario 
+* La vista obtiene los datos del modelo cuando este ha cambiado y despliega estos 
 
 
 
