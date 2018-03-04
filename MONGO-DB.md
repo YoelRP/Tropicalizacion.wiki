@@ -53,6 +53,10 @@ este va a buscar todos los que sean menores que 20 esto es porque lt= less than(
 * $gt mayor 
 * $gte mayor o igual 
 * $ne No es igual 
-para agregar mas de una condicion en forma de AND usamos una ","  y en forma de or usamos $or : [{key1: valor1},{key2: valor2}]
+
+
+para agregar mas de una condicion en forma de AND usamos una ","  y
+
+para agregar mas en forma de or usamos $or : [{key1: valor1},{key2: valor2}]
 
 
