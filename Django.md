@@ -1,3 +1,5 @@
+![Django](https://www.openshot.org/images/uploads/archive/504px-Django-logo.png)
+
 
 Django es un python web framework libre  este nos ayuda a manejar con mayor facilidad el comportamiento de los diferentes 
  
