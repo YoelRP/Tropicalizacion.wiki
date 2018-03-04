@@ -15,5 +15,8 @@ Tambien nos ofrece algunos ejemplos de como crear los tipos paginas mas comunes 
 
 
 Tambien existen varios coursos de de bootstrap 
+tanto como para bootstrap 3 
+[bootstrap 3 ](https://www.youtube.com/watch?v=nug1pMke-y4&list=PLhSj3UTs2_yWTKvu1Aq3xUhzIJNBZ3MFW)
 
-[Curso](https://www.youtube.com/watch?v=nug1pMke-y4&list=PLhSj3UTs2_yWTKvu1Aq3xUhzIJNBZ3MFW)
+como para bootstrap 4
+[bootstap 4 ](https://www.youtube.com/watch?v=xzZBp0hPX0Y&list=PLhSj3UTs2_yWTKvu1Aq3xUhzIJNBZ3MFW&index=39)
