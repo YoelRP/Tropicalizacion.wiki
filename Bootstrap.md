@@ -1,4 +1,4 @@
-Bootstrap es un libreria open source para trabaja en el front end del diseño de aplicaciones web y painas web este tiene templates para HTML y CSS, Una de las grandes ventajas que tiene bootstap es su regilla esto le permite adaptar el sitio web no solo a para computadoras si no que tambien para dispositivos moviles , ademas de esto tiene botones y tablas las cuales nos permite crear un sitio que sea amigable con el usuario. 
+Bootstrap es un libreria open source para trabaja en el front end del diseño de aplicaciones web y painas web este tiene templates para HTML y CSS, una de las grandes ventajas que tiene bootstap es su regilla esto le permite adaptar el sitio web no solo a para computadoras si no que tambien para dispositivos moviles , ademas de esto tiene botones y tablas las cuales nos permite crear un sitio que sea amigable con el usuario. 
 
 ### Diferencias entre bootstrap 3 y  bootstrap 4
 
