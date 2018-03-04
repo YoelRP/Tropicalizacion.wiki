@@ -3,7 +3,7 @@ tiene como caracteristica principal que es NoSQL lo que quiere deci que es una b
 
 
 ## Uso 
-Esta aplicacion es de codigo libre  libre y se puede descargar de github,
+Esta aplicacion es de codigo libre  libre y se puede descargar de github [mongoDBGIT](https://www.youtube.com/redirect?q=https%3A%2F%2Fgithub.com%2FFaztTech%2Fmongodb-course%2Fblob%2Fmaster%2Ffirst-db.js&redir_token=6873QmRgjEyKgNmqbHmelonvRcp8MTUyMDIxMzgwMkAxNTIwMTI3NDAy&event=video_description&v=Apbk83XL8L8),
 Windows despues de intalar se puede usar la terminal de windows 
 usamos la terminal CMD 
 
@@ -59,4 +59,11 @@ para agregar mas de una condicion en forma de AND usamos una ","  y
 
 para agregar mas en forma de or usamos $or : [{key1: valor1},{key2: valor2}]
 
+tambien puedo limitar la cantidad de documentos 
+
+db.<nombre de la clase>.limit(<cantidad de datos a limitar>)
+
+tambien puedo pedir los datos ordenados con la funcion sort 
+
+db.<nombre de la clase>.sort({valor:1})
 
