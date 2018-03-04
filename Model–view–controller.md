@@ -1,3 +1,5 @@
+![MVC](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/ModelViewControllerDiagram2.svg/313px-ModelViewControllerDiagram2.svg.png)
+
 Es un modelo de arquitectura de software muy usada para separar los datos de la logica de negocio, es muy usado este esquema ya que nos permite tener seguridad , esto es usado en aplicaciones web cuyo objetivo es tener una estructura organizada que le da escalabilitad y organizacion 
 
 
