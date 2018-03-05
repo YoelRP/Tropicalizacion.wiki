@@ -31,3 +31,6 @@ sudo apt-get update sudo apt-get install mysql-server
 tambien es util ver el git de como iniciar el uso de MySQL 
 
 [Get Start](https://gist.github.com/hofmannsven/9164408)
+
+Wiki official 
+[Wiki MySQL](https://community.oracle.com/community/database/my-sql)
