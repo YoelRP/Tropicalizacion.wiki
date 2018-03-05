@@ -58,12 +58,28 @@ MongoDB
 * Canalización de agregación
 
 Ventajas de MongoDB
-* crear aplicaciones más rápido
-*  manejar tipos de datos muy diversos
-* administrar aplicaciones de manera más eficiente a escala.
+* Crear aplicaciones más rápido
+* Manejar tipos de datos muy diversos
+* Administrar aplicaciones de manera más eficiente a escala.
+
+
 Ventajas de MySQL
+
 * Aplicación que requiera transacciones de múltiples filas.
 * Muy amplia documentacion 
 
 # Controladores 
-Para los controladores vamos a analizar 3 Flask, Django y Angular,
+Para los controladores vamos a analizar Flask y  Django; Estos son dos de los mas usados frameworks para backend. 
+Mucha de la diferencia de estos dos esta en su filosofia mientras Flask se mantiene ligero y flexible, mientras Django es extenso tiene todo lo que es necesario para  la plataforma   
+
+Ventajas Django
+
+* Bootstrapping  tools built (Esta preparado para usar Bootstrap )
+* Tiene una comunidad mucho mas grande que Flask 
+* Documentacion extensa 
+* Puede usar bases de datos NoSQL 
+
+Ventajas Flask  
+* Es mas ligero tiene muchos menos lineas de codigo
+* Es mas facil de usar 
+* Generalmente puede tener un mayor rendimiento que Django 
