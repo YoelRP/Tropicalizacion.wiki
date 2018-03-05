@@ -4,15 +4,15 @@
 
 
 
-tiene como caracteristica principal que es NoSQL lo que quiere deci que es una base de datos no ralacionada este tipo de mecanismos de de almacenamiento estas son utiliazadas para bigf data y aplicaciones web en tiempo real entre sus ventajas esta que se pueden crar documentos sin una estructura definida cada documento puede tener una estructura propia, la sintaxis puede varias entre bases de datos y se pueden agregar archivos sobre la marcha. 
+tiene como característica principal que es NoSQL lo que quiere decir que es una base de datos no relacionada este tipo de mecanismos de de almacenamiento estas son utilizadas para big data y aplicaciones web en tiempo real entre sus ventajas está que se pueden crear documentos sin una estructura definida cada documento puede tener una estructura propia, la sintaxis puede várias entre bases de datos y se pueden agregar archivos sobre la marcha. 
 
 
 ## Uso 
 Esta aplicacion es de codigo libre  libre y se puede descargar de github [mongoDBGIT](https://www.youtube.com/redirect?q=https%3A%2F%2Fgithub.com%2FFaztTech%2Fmongodb-course%2Fblob%2Fmaster%2Ffirst-db.js&redir_token=6873QmRgjEyKgNmqbHmelonvRcp8MTUyMDIxMzgwMkAxNTIwMTI3NDAy&event=video_description&v=Apbk83XL8L8),
-Windows despues de intalar se puede usar la terminal de windows 
+Windows despues de instalar se puede usar la terminal de windows 
 usamos la terminal CMD 
 
-usamos el comando "cd" para ir a la direccion  
+usamos el comando "cd" para ir a la dirección  
 `C:\mongodb\bin `
 
 ahora ejecutamos el comando : 
@@ -23,7 +23,7 @@ usamos el comando
 
 `Show dbs `
 
-para ver los las dbs basicas que tenemos 
+para ver los las dbs básicas que tenemos 
 
 luego de esto podemos usar el comando 
 
@@ -35,7 +35,7 @@ el comando
 
 muestra la base de datos donde estoy trabajando 
 
-para crear una base de datos con sus caracteristicas 
+para crear una base de datos con sus características 
 
 `db.<nombre de la clase >.insert<<atributo1:"valor",atributo2:"valor2",atributo3:"valor3">>`
 
@@ -43,32 +43,33 @@ en el caso de las plantas que es uno de los primeros proyectos en este TCU podem
 
 `db.plantas.insert<<Nombre : "Dactylorhiza sambucina" , familia:"Orchidoideae", tipo :"Hierba" >>`
 
-podemos usar el metodo find para encontrar todos los datos dentro de un documento:
+podemos usar el método find para encontrar todos los datos dentro de un documento:
 db.<nombre de la clase>.find()
 
-esta operacion tambien no permite sabe si alguno cumple un determinado valor por ejemplo
+esta operación también nos permite saber si alguno cumple un determinado valor por ejemplo
 db.<nombre de la clase>.find({"valor": 15.0})
 
-encuantra todos los que cumplan que en el campo de valor tener 15.0 tambian se puede usar para encontrar otras condiciones como
+encuentra todos los que cumplan que en el campo de valor tener 15.0 también se puede usar para encontrar otras condiciones como
 
 db.<nombre de la clase>.find({"valor": {$lt: 20.0}})
 
-este va a buscar todos los que sean menores que 20 esto es porque lt= less than(menos que ) al igual hay otas condiciones como: 
+este va a buscar todos los que sean menores que 20 esto es porque lt= less than(menos que ) al igual hay otras condiciones como: 
 * $lte menor o igual 
 * $gt mayor 
 * $gte mayor o igual 
 * $ne No es igual 
 
 
-para agregar mas de una condicion en forma de AND usamos una ","  y
+para agregar más de una condición en forma de AND usamos una ","  y
 
-para agregar mas en forma de or usamos $or : [{key1: valor1},{key2: valor2}]
+para agregar más en forma de or usamos $or : [{key1: valor1},{key2: valor2}]
 
-tambien puedo limitar la cantidad de documentos 
+también puedo limitar la cantidad de documentos 
 
 db.<nombre de la clase>.limit(<cantidad de datos a limitar>)
 
-tambien puedo pedir los datos ordenados con la funcion sort 
+tambien puedo pedir los datos ordenados con la función sort  (ordenar )
 
 db.<nombre de la clase>.sort({valor:1})
+
 
