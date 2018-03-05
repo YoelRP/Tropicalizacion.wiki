@@ -69,7 +69,7 @@ Ventajas de MySQL
 * Muy amplia documentacion 
 
 # Controladores 
-Para los controladores vamos a analizar Flask y  Django; Estos son dos de los mas usados frameworks para backend. 
+Para los controladores vamos a analizar  [Flask](https://github.com/YoelRP/Tropicalizacion/wiki/Flask) y  [Django](https://github.com/YoelRP/Tropicalizacion/wiki/Django); Estos son dos de los mas usados frameworks para backend. 
 Mucha de la diferencia de estos dos esta en su filosofia mientras Flask se mantiene ligero y flexible, mientras Django es extenso tiene todo lo que es necesario para  la plataforma   
 
 Ventajas Django
