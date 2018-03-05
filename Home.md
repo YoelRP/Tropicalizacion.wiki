@@ -1,4 +1,4 @@
-Este es el Wiki para el TCU de Tropicalizacion de la tecnologia !
+Este es el Wiki para el TCU de Tropicalización de la tecnologia !
 
 
 # Desarrollo de paginas Web 
@@ -10,7 +10,7 @@ Para lograr elegir correctamente cada uno de los frameworks para las vistas se t
 
 ## Similitudes 
 
-Los 3 son libres y se puede editar su codigo para hacer mejoras, contienen 
+Los 3 son libres y se puede editar su código para hacer mejoras, contienen 
 * Barra de navegación
 * Botones
 * Paginación
@@ -19,21 +19,21 @@ Los 3 son libres y se puede editar su codigo para hacer mejoras, contienen
 * Sistema de grillas
 
 ## Ventajas de Bootstrap
-* Tiene una de las comunidades más grandes con mas de 41,000+ preguntas en Stack Overflow
+* Tiene una de las comunidades más grandes con más de 41,000+ preguntas en Stack Overflow
 
 * Mayor compatibilidad con el navegador
 
  Puede usar Less o Sass
 ## Ventajas de Foundation
-* Tiene un enfoque mas personalizable 
+* Tiene un enfoque más personalizable 
 * No tiene necesidad de clases extra ya que tiene  aspectos básicos de CSS incorporados
 * Admite un desarrollo rápido de proyectos.
 ## Ventajas de Skeleton
 
-* Es el mas ligero y sencillo de los 3 tiene solo 400 lineas de codigo 
-* Esta orientado a dispositivos moviles 
+* Es el más ligero y sencillo de los 3 tiene solo 400 líneas de código 
+* Está orientado a dispositivos móviles 
 
-La eleccion de Framework depende de los diseñadores sucede lo mismo que cuando se elige un lenguaje de programacion depende de la orientacion que se quiere , el objetivo, el soporte del mismo, pero para cada uno de estos se encotro al menos un tutorial . 
+La elección de Framework depende de los diseñadores sucede lo mismo que cuando se elige un lenguaje de programación depende de la orientación que se quiere , el objetivo, el soporte del mismo, pero para cada uno de estos se encontró al menos un tutorial . 
 
 # Modelos 
 Para los modelos tenemos dos tipos los SQL como [MySQL](https://github.com/YoelRP/Tropicalizacion/wiki/MySQL) y noSQL como [MongoDB](https://github.com/YoelRP/Tropicalizacion/wiki/MONGO-DB) , en este wiki nos enfocaremos en estos dos  sistema de gestión de bases de datos uno de cada clase para dar opciones al diseñador.
@@ -75,11 +75,12 @@ Mucha de la diferencia de estos dos esta en su filosofia mientras Flask se manti
 Ventajas Django
 
 * Bootstrapping  tools built (Esta preparado para usar Bootstrap )
-* Tiene una comunidad mucho mas grande que Flask 
+* Tiene una comunidad mucho más grande que Flask 
 * Documentacion extensa 
 * Puede usar bases de datos NoSQL 
 
 Ventajas Flask  
-* Es mas ligero tiene muchos menos lineas de codigo
+* Es más ligero tiene muchos menos lineas de codigo
 * Es mas facil de usar 
 * Generalmente puede tener un mayor rendimiento que Django 
+
