@@ -1,4 +1,4 @@
-Un framework es una abstracción en la que tenemos un conjunto de estándares, convenciones , paradigmas y metodologías, que ya han sido probadas, este nos da la ventaja de evitar tareas respetivas y nos ayuda a aumentar la productividad este entorno de marco universal tiene que ser reutilizable , los frameworks pueden incluir soporte, compiladores , bibliotecas , conjuntos de herramienta. Estoy ayudan al trabajo en equipo ya que al mantener todos las mismas prácticas se puede crear un producto de mayor calidad.
+Un framework es una abstracción en la que tenemos un conjunto de estándares, convenciones , paradigmas y metodologías, que ya han sido probadas, este nos da la ventaja de evitar tareas respectivas y nos ayuda a aumentar la productividad este entorno de marco universal tiene que ser reutilizable , los frameworks pueden incluir soporte, compiladores , bibliotecas , conjuntos de herramienta. Estoy ayudan al trabajo en equipo ya que al mantener todos las mismas prácticas se puede crear un producto de mayor calidad.
 
 Existen varios tipos de framework como son 
 # Model–view–controller 
@@ -17,3 +17,5 @@ Esta capa se encarga de procesar los datos de los comandos, evalúa estos y hace
 
 Capa de acceso de datos  
 En este se tienen una o más clases que se encargan de accesar los datos entre más capas se tienen más lenta suele ser el proceso pero también suele ser más seguro.
+
+
